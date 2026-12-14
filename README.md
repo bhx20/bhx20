@@ -1,11 +1,10 @@
-### Hello there 👋
+### Hi there 👋
 
-Thanks for visiting my GitHub profile!
+I'm a software engineer from India 🇮🇳
 
-- Check out my profile summary here: [https://profile-summary-for-github.com/user/bhx20](https://profile-summary-for-github.com/user/bhx20)
-- Reach me at: 📧 [sanketkalathiya201@gmail.com](mailto:sanketkalathiya201@gmail.com)
-
-## GitHub Streak
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=bhx20&theme=flag-india&hide_border=true&border_radius=0&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
-
+- 🚀 I build applications with [Flutter](https://flutter.dev/) and [Dart](https://dart.dev/)
+- 📦 I maintain [Flutter Agentation](https://pub.dev/packages/flutter_agentation)
+- ⚡ I maintain [Preload Google Ads](https://pub.dev/packages/preload_google_ads)
+- 🏗️ I love software architecture and exploring AI-powered development
+- 🤝 I'm open to collaborating on open-source projects
+- 🔥 Fun fact: I work day and night on my products until they feel perfect!
